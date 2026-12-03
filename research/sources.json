@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "海鮮和食 玖-KYU-｜札幌すすきの 個室・接待",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-24:00",
+      "月曜日の営業時間": "17:00-24:00",
+      "火曜日の営業時間": "17:00-24:00",
+      "水曜日の営業時間": "17:00-24:00",
+      "木曜日の営業時間": "17:00-24:00",
+      "金曜日の営業時間": "17:00-24:00",
+      "土曜日の営業時間": "17:00-24:00"
+    },
+    "source": "https://www.google.com/maps?cid=13916712704844525648",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "旬の恵みと・至福の時間 海鮮和食 【玖- KYU -】"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=13916712704844525648",
+    "https://www.hotpepper.jp/strJ004633566/",
+    "https://www.instagram.com/kanikaki_kyu_sapporo/"
+  ],
+  "photoSource": {
+    "folder": "1o0pKDk2M-X7CJEHvL7BGjvgHszGwyGoC",
+    "hero": {
+      "driveId": "13-hICcaAv39lOHz3pWkFQtN-lkNHZ_q2",
+      "title": "P050544127_480.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "detail": {
+      "driveId": "1e-rZ_19WzkwJojlnywwuWKqFTBeuE_GN",
+      "title": "P050544129_480.jpg",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "omissions": [
+    "HotPepper冒頭20歳未満入店不可と詳細お子様OKが矛盾。子供可を確約せず予約確認。定休日なし表記と予約カレンダー休ありのため営業日確認。"
+  ]
+}
